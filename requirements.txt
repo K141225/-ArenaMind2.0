@@ -1,0 +1,45 @@
+# --- Core web/app frameworks ---
+streamlit>=1.38,<2.0
+fastapi>=0.112,<1.0
+uvicorn[standard]>=0.30,<1.0
+pydantic>=2.7,<3.0
+
+# --- Generative AI ---
+google-genai>=0.3,<1.0
+langchain>=0.2,<0.3
+langchain-community>=0.2,<0.3
+
+# --- Computer vision / crowd intelligence ---
+opencv-python-headless>=4.10,<5.0
+numpy>=1.26,<2.0
+# ultralytics (YOLOv8) is optional - only needed if USE_YOLO=true in .env
+ultralytics>=8.2,<9.0
+
+# --- Data / analytics ---
+pandas>=2.2,<3.0
+plotly>=5.22,<6.0
+
+# --- Vector database ---
+faiss-cpu>=1.8,<2.0
+
+# --- Voice ---
+gTTS>=2.5,<3.0
+
+# --- Translation ---
+deep-translator>=1.11,<2.0
+
+# --- Maps / routing ---
+folium>=0.17,<1.0
+streamlit-folium>=0.22,<1.0
+networkx>=3.3,<4.0
+
+# --- PDF report generation ---
+reportlab>=4.2,<5.0
+
+# --- Misc ---
+python-dotenv>=1.0,<2.0
+requests>=2.32,<3.0
+
+# --- Testing ---
+pytest>=8.2,<9.0
+httpx>=0.27,<1.0

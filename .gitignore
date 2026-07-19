@@ -1,0 +1,24 @@
+# --- Python ---
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+venv/
+.venv/
+*.egg-info/
+
+# --- Environment / secrets ---
+.env
+
+# --- Runtime data (keep folders, ignore generated contents) ---
+data/*.db
+data/logs/*.log
+reports/*.pdf
+
+# --- OS / editor ---
+.DS_Store
+.vscode/
+.idea/
+
+# --- Streamlit ---
+.streamlit/secrets.toml
